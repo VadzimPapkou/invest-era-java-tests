@@ -1,0 +1,12 @@
+---
+description: Selenium browser automation conventions. Use when writing or changing Selenium tests.
+globs: **/*.java
+alwaysApply: false
+---
+
+# Selenium
+
+- Documentation index: https://www.selenium.dev/llms.txt
+- Examples: https://github.com/SeleniumHQ/seleniumhq.github.io/tree/trunk/examples
+- Fetch the relevant documentation page before using a Selenium API you are not certain about.
+- If an API is not in the current documentation or API reference, it does not exist.
